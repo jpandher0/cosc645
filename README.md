@@ -1,5 +1,9 @@
 # COSC645 – Resume-to-Job Matching
 
+< [**Launch Live Application**](https://jpandher0-cosc645-app-ar0nlk.streamlit.app/) >
+
+**Try it here:** [https://jpandher0-cosc645-app-ar0nlk.streamlit.app/](https://jpandher0-cosc645-app-ar0nlk.streamlit.app/)
+
 A resume-to-job matching application that evaluates how closely a candidate's resume aligns with a job description using keyword matching, semantic similarity, and skill coverage.
 
 ## Features
@@ -20,17 +24,13 @@ A resume-to-job matching application that evaluates how closely a candidate's re
 - Pandas
 - NumPy
 
-## Prerequisites
+[**Open the Live Application →**](https://jpandher0-cosc645-app-ar0nlk.streamlit.app/)
 
-Before getting started, make sure you have installed:
-
-- Python 3.10 or later
-- Git
-- pip (Python package installer)
+---
 
 ## Getting Started
 
-Follow these steps to run the application locally.
+To run the application locally, follow the installation instructions below.
 
 ### 1. Clone the repository
 
